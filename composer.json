@@ -1,0 +1,24 @@
+{
+    "name": "herkobi/customer",
+    "description": "Herkobi paneli için generic cari kart (müşteri) yönetimi modülü. Tek başına çalışır; başka modüle bağımlı değildir.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Herkobi\\Customer\\": "src/",
+            "Herkobi\\Customer\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Herkobi\\Customer\\CustomerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

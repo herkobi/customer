@@ -1,0 +1,18 @@
+{
+    "key": "customer",
+    "name": "Cari Kart",
+    "description": "Generic müşteri (cari kart) yönetimi. Tek başına çalışır; başka modüle bağımlı değildir.",
+    "version": "1.0.0",
+    "provider": "Herkobi\\Customer\\CustomerServiceProvider",
+    "areas": ["panel"],
+
+    "requires": { "php": "^8.4", "laravel": "^13.0", "herkobi": "^1.0" },
+
+    "comment_publish": "Ön yüz sayfaları host'un vendor-tarama'sıyla derlenir (karar.md §7); publish edilmez. Publish yalnızca mail/asset içindir — customer'da yok.",
+    "publish": [],
+
+    "migrate": true,
+    "permissions": "remove",
+    "purge_data": false,
+    "enabled": true
+}
